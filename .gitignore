@@ -1,0 +1,15 @@
+# Claude
+.claude/memory/
+.claude/worktrees/
+.claude/tasks/
+.claude/sessions/
+.claude/scheduled_tasks.json
+
+# Temp
+*.tmp
+*.log
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
